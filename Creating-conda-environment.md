@@ -8,3 +8,6 @@ For this project, the environment information is kept in ```environment.dev.yaml
 * Start the Anaconda prompt and change directory to the project folder where you have downloaded this file 
 * Run the following command:  
 `conda env create -f environment.dev.yaml`
+
+
+Refer to [Managing Environments](https://conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html) for learning more on managing environments. 
