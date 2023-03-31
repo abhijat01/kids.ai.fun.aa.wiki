@@ -6,6 +6,5 @@ For this project, the environment information is kept in ```environment.dev.yaml
 
 * Download [environment.dev.yaml](https://raw.githubusercontent.com/abhijat01/kids.ai.fun.aa/main/environment.dev.yaml) file and save it in your project folder (top level). 
 * Start the Anaconda prompt and change directory to the project folder where you have downloaded this file 
-* Run the following command: 
-
-    conda env create -f environment.dev.yaml 
+* Run the following command:  
+`conda env create -f environment.dev.yaml`
