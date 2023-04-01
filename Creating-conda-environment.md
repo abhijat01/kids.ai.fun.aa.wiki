@@ -23,6 +23,8 @@ Install Jupyter lab
 
 # Creating environment using the yaml file 
 
+You should follow these steps after creating a project  folder. 
+
 The following steps are for using the environment file which you should ignore for the time. 
 
 You can create a conda environment from an yaml file :
