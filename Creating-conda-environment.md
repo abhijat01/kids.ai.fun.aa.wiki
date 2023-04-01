@@ -1,6 +1,6 @@
 We will create a new conda environment using the following command 
 
-`conda create --name ai.fun `
+`conda create -y --name ai.fun `
 
 The following steps are for using the environment file which you should ignore for the time. 
 
