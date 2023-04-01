@@ -6,6 +6,10 @@ Using the newly created environment
 
 `conda activate ai.fun `
 
+Install packages 
+
+`conda install flask flask-cors requests `
+
 The following steps are for using the environment file which you should ignore for the time. 
 
 You can create a conda environment from an yaml file :
