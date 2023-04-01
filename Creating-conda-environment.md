@@ -1,3 +1,5 @@
+# Creating environment for the first session 
+
 We will create a new conda environment using the following command 
 
 `conda create -y --name ai.fun `
@@ -14,6 +16,8 @@ Install packages
 Install openai 
 
 `conda install openai `
+
+# Creating environment using the yaml file 
 
 The following steps are for using the environment file which you should ignore for the time. 
 
