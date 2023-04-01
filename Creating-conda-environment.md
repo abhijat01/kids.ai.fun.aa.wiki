@@ -17,6 +17,10 @@ Install openai
 
 `conda install openai `
 
+Install Jupyter lab 
+
+`conda install jupyterlab`
+
 # Creating environment using the yaml file 
 
 The following steps are for using the environment file which you should ignore for the time. 
