@@ -2,6 +2,10 @@ We will create a new conda environment using the following command
 
 `conda create -y --name ai.fun `
 
+Using the newly created environment 
+
+`conda activate ai.fun `
+
 The following steps are for using the environment file which you should ignore for the time. 
 
 You can create a conda environment from an yaml file :
