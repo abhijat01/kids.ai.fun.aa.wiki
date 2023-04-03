@@ -10,11 +10,11 @@ Using the newly created environment
 
 Install packages 
 
-`conda install flask flask-cors requests `
+`conda install -y flask flask-cors requests `
 
 Install Jupyter lab 
 
-`conda install jupyterlab`
+`conda install -y jupyterlab`
 
 Install openai 
 
