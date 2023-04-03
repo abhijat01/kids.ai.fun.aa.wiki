@@ -12,14 +12,13 @@ Install packages
 
 `conda install flask flask-cors requests `
 
-
-Install openai 
-
-`conda install openai `
-
 Install Jupyter lab 
 
 `conda install jupyterlab`
+
+Install openai 
+
+`pipinstall openai `
 
 # Creating environment using the yaml file 
 
