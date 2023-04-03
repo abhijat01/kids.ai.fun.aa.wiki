@@ -18,7 +18,7 @@ Install Jupyter lab
 
 Install openai 
 
-`pipinstall openai `
+`pip install openai `
 
 # Creating environment using the yaml file 
 
