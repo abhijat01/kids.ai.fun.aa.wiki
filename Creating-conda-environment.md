@@ -16,9 +16,15 @@ Install Jupyter lab
 
 `conda install -y jupyterlab`
 
-Install openai 
+Install openai - either run pip or conda 
+Pip:
 
-`pip install openai `
+   `pip install openai `
+
+Conda:
+
+   ` conda install -c conda-forge openai`
+
 
 # Creating environment using the yaml file 
 
