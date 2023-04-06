@@ -22,15 +22,16 @@ Install openai
 
 # Creating environment using the yaml file 
 
-You should follow these steps after creating a project  folder. 
+The following steps are for using the environment file. You do not need to follow these steps if you have already manually created environment and installed dependencies by following steps in the previous section. 
 
-The following steps are for using the environment file which you should ignore for the time. 
-
-You can create a conda environment from an yaml file :
+## Steps 
+In general, you can create a conda environment from an yaml ```environment.yaml``` file using the following command :
  
 `conda env create -f environment.yaml ` 
 
 For this project, the environment information is kept in ```environment.dev.yaml``` . 
+
+Create a project folder  and then follow these steps: 
 
 * Download [environment.dev.yaml](https://raw.githubusercontent.com/abhijat01/kids.ai.fun.aa/main/environment.dev.yaml) file and save it in your project folder (top level). 
 * Start the Anaconda prompt and change directory to the project folder where you have downloaded this file 
