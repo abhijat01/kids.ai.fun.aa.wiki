@@ -22,7 +22,7 @@ Install openai
 
 # Creating environment using the yaml file 
 
-The following steps are for using the environment file. You do not need to follow these steps if you have already manually created environment and installed dependencies by following steps in the previous section. 
+The following steps are for using the environment file. You do not need to follow these steps if you have already manually created an environment and have installed dependencies by following steps in the previous section. 
 
 ## Steps 
 In general, you can create a conda environment from an yaml ```environment.yaml``` file using the following command :
